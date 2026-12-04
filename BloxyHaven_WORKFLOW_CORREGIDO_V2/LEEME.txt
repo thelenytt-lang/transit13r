@@ -1,0 +1,13 @@
+BLOXYHAVEN TRANSITO - FLUJO DE COMPILACION
+
+Este ZIP contiene el archivo de GitHub Actions:
+.github/workflows/android.yml
+
+IMPORTANTE: este ZIP SOLO actualiza el flujo de compilacion. NO contiene el proyecto Android (settings.gradle, build.gradle y carpeta app). Si esos archivos no estan en el repositorio, el flujo avisara que falta settings.gradle. El flujo no puede crear por si solo el proyecto ni el APK.
+
+Para instalarlo desde GitHub:
+1. Descarga y descomprime este ZIP en tu PC.
+2. En tu repositorio, abre la carpeta .github/workflows.
+3. Abre android.yml y reemplaza todo su contenido por el archivo de este ZIP.
+4. Guarda con Commit changes.
+5. Ejecuta el flujo desde Actions.
